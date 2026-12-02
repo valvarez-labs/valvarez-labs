@@ -27,17 +27,20 @@ Lo que aprendo en clase lo pruebo en mi propio servidor: ahí viven mis webs y m
   </tr>
   <tr>
     <td><a href="https://encuadre.alcasite.com"><img src="assets/encuadre.png" alt="Encuadre: app de capturas de pantalla"></a></td>
-    <td><a href="https://alcasite.com/docs/"><img src="assets/minube.png" alt="Mi nube: servidor propio con Proxmox"></a></td>
+    <td><a href="https://tempo.alcasite.com"><img src="assets/tempo.png" alt="Tempo: planificador de contenido para Instagram"></a></td>
   </tr>
   <tr>
     <td><b><a href="https://encuadre.alcasite.com">Encuadre</a></b> · capturas de pantalla que tapan solas los datos sensibles, adaptada a Linux con Wayland (Fedora y GNOME).</td>
-    <td><b><a href="https://alcasite.com/docs/">Mi nube</a></b> · servidor dedicado con Proxmox VE: 7 contenedores Debian, cortafuegos en cada uno y todo documentado.</td>
+    <td><b><a href="https://tempo.alcasite.com">Tempo</a></b> · planifica reels, posts e historias de varias cuentas con un calendario semanal y un tablero de pósits, sin conectar con Instagram.</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="https://alcasite.com/docs/"><img src="assets/minube.png" alt="Mi nube: servidor propio con Proxmox" width="50%"></a><br><b><a href="https://alcasite.com/docs/">Mi nube</a></b> · servidor dedicado con Proxmox VE: 8 contenedores Debian, cortafuegos en cada uno y todo documentado.</td>
   </tr>
 </table>
 
 ### Cómo está montado
 
-<img src="assets/infra.png" alt="Navegador → Cloudflare (túnel cifrado, sin puertos abiertos) → Proxmox VE con los contenedores web-alcasite, web-holgura, web-lazo, web-encuadre, bookstack, panel-docs y desarrollo" width="100%">
+<img src="assets/infra.png" alt="Navegador → Cloudflare (túnel cifrado, sin puertos abiertos) → Proxmox VE con los contenedores web-alcasite, web-holgura, web-lazo, web-encuadre, web-tempo, bookstack, panel-docs y desarrollo" width="100%">
 
 Cada contenedor tiene su propio cortafuegos (**nftables**) que limita también lo que puede salir. Se publica por **SSH** con usuarios que solo pueden escribir en su carpeta, todo va en **git** y hay copias de seguridad diarias. La documentación pasa por un panel propio que oculta contraseñas, claves e IPs antes de salir a [alcasite.com/docs](https://alcasite.com/docs/).
 
